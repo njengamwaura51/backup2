@@ -1,0 +1,15 @@
+.local/
+.nvm/
+.npm/
+.cache/
+.codex/
+.config/
+.azure/
+.ssh/
+.copilot/
+.bash_history
+.lesshst
+.sudo_as_admin_successful
+node_modules/
+.env
+.DS_Store

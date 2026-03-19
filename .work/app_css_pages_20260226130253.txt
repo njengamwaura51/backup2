@@ -1,0 +1,15 @@
+/var/www/clearance/admin_add_staff.php
+/var/www/clearance/admin_add_student.php
+/var/www/clearance/admin_dashboard.php
+/var/www/clearance/admin_edit_staff.php
+/var/www/clearance/admin_edit_student.php
+/var/www/clearance/admin_loginpage.php
+/var/www/clearance/admin_reports.php
+/var/www/clearance/admin_settings.php
+/var/www/clearance/admin_staff.php
+/var/www/clearance/admin_students.php
+/var/www/clearance/admin_view_student.php
+/var/www/clearance/staff_dashboard.php
+/var/www/clearance/staff_loginpage.php
+/var/www/clearance/student_dashboard.php
+/var/www/clearance/student_loginpage.php

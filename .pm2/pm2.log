@@ -1,0 +1,306 @@
+2026-02-18T03:18:19: PM2 log: ===============================================================================
+2026-02-18T03:18:19: PM2 log: --- New PM2 Daemon started ----------------------------------------------------
+2026-02-18T03:18:19: PM2 log: Time                 : Wed Feb 18 2026 03:18:19 GMT+0000 (Coordinated Universal Time)
+2026-02-18T03:18:19: PM2 log: PM2 version          : 6.0.14
+2026-02-18T03:18:19: PM2 log: Node.js version      : 20.20.0
+2026-02-18T03:18:19: PM2 log: Current arch         : x64
+2026-02-18T03:18:19: PM2 log: PM2 home             : /home/pirate/.pm2
+2026-02-18T03:18:19: PM2 log: PM2 PID file         : /home/pirate/.pm2/pm2.pid
+2026-02-18T03:18:19: PM2 log: RPC socket file      : /home/pirate/.pm2/rpc.sock
+2026-02-18T03:18:19: PM2 log: BUS socket file      : /home/pirate/.pm2/pub.sock
+2026-02-18T03:18:19: PM2 log: Application log path : /home/pirate/.pm2/logs
+2026-02-18T03:18:19: PM2 log: Worker Interval      : 30000
+2026-02-18T03:18:19: PM2 log: Process dump file    : /home/pirate/.pm2/dump.pm2
+2026-02-18T03:18:19: PM2 log: Concurrent actions   : 2
+2026-02-18T03:18:19: PM2 log: SIGTERM timeout      : 1600
+2026-02-18T03:18:19: PM2 log: Runtime Binary       : /usr/bin/node
+2026-02-18T03:18:19: PM2 log: ===============================================================================
+2026-02-18T03:21:17: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T03:21:17: PM2 log: App [investor:0] online
+2026-02-18T09:58:16: PM2 log: Stopping app:investor id:0
+2026-02-18T09:58:16: PM2 log: App [investor:0] exited with code [0] via signal [SIGINT]
+2026-02-18T09:58:16: PM2 log: pid=12387 msg=process killed
+2026-02-18T09:58:16: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T09:58:16: PM2 log: App [investor:0] online
+2026-02-18T09:58:16: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T09:58:16: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T09:58:16: PM2 log: App [investor:0] online
+2026-02-18T09:58:16: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T09:58:16: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T09:58:16: PM2 log: App [investor:0] online
+2026-02-18T09:58:17: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T09:58:17: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T09:58:17: PM2 log: App [investor:0] online
+2026-02-18T09:58:17: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T09:58:17: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T09:58:17: PM2 log: App [investor:0] online
+2026-02-18T09:58:17: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T09:58:17: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T09:58:17: PM2 log: App [investor:0] online
+2026-02-18T09:58:17: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T09:58:17: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T09:58:17: PM2 log: App [investor:0] online
+2026-02-18T09:58:17: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T09:58:17: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T09:58:17: PM2 log: App [investor:0] online
+2026-02-18T09:58:17: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T09:58:17: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T09:58:17: PM2 log: App [investor:0] online
+2026-02-18T09:58:18: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T09:58:18: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T09:58:18: PM2 log: App [investor:0] online
+2026-02-18T09:58:18: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T09:58:18: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T09:58:18: PM2 log: App [investor:0] online
+2026-02-18T09:58:18: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T09:58:18: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T09:58:18: PM2 log: App [investor:0] online
+2026-02-18T09:58:18: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T09:58:18: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T09:58:18: PM2 log: App [investor:0] online
+2026-02-18T09:58:18: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T09:58:18: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T09:58:18: PM2 log: App [investor:0] online
+2026-02-18T09:58:18: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T09:58:18: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T09:58:18: PM2 log: App [investor:0] online
+2026-02-18T09:58:19: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T09:58:19: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T09:58:19: PM2 log: App [investor:0] online
+2026-02-18T09:58:19: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T09:58:19: PM2 log: Script /home/pirate/investor/server.js had too many unstable restarts (16). Stopped. "errored"
+2026-02-18T10:02:56: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:02:56: PM2 log: App [investor:0] online
+2026-02-18T10:02:56: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T10:02:56: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:02:56: PM2 log: App [investor:0] online
+2026-02-18T10:02:56: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T10:02:56: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:02:56: PM2 log: App [investor:0] online
+2026-02-18T10:02:56: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T10:02:56: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:02:56: PM2 log: App [investor:0] online
+2026-02-18T10:02:57: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T10:02:57: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:02:57: PM2 log: App [investor:0] online
+2026-02-18T10:02:57: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T10:02:57: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:02:57: PM2 log: App [investor:0] online
+2026-02-18T10:02:57: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T10:02:57: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:02:57: PM2 log: App [investor:0] online
+2026-02-18T10:02:57: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T10:02:57: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:02:57: PM2 log: App [investor:0] online
+2026-02-18T10:02:57: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T10:02:57: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:02:57: PM2 log: App [investor:0] online
+2026-02-18T10:02:57: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T10:02:57: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:02:57: PM2 log: App [investor:0] online
+2026-02-18T10:02:58: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T10:02:58: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:02:58: PM2 log: App [investor:0] online
+2026-02-18T10:02:58: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T10:02:58: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:02:58: PM2 log: App [investor:0] online
+2026-02-18T10:02:58: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T10:02:58: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:02:58: PM2 log: App [investor:0] online
+2026-02-18T10:02:58: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T10:02:58: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:02:58: PM2 log: App [investor:0] online
+2026-02-18T10:02:58: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T10:02:58: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:02:58: PM2 log: App [investor:0] online
+2026-02-18T10:02:59: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T10:02:59: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:02:59: PM2 log: App [investor:0] online
+2026-02-18T10:02:59: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T10:02:59: PM2 log: Script /home/pirate/investor/server.js had too many unstable restarts (16). Stopped. "errored"
+2026-02-18T10:09:46: PM2 log: Stopping app:investor id:0
+2026-02-18T10:09:46: PM2 error: app=investor id=0 does not have a pid
+2026-02-18T10:09:46: PM2 log: PM2 successfully stopped
+2026-02-18T10:09:46: PM2 log: ===============================================================================
+2026-02-18T10:09:46: PM2 log: --- New PM2 Daemon started ----------------------------------------------------
+2026-02-18T10:09:46: PM2 log: Time                 : Wed Feb 18 2026 10:09:46 GMT+0000 (Coordinated Universal Time)
+2026-02-18T10:09:46: PM2 log: PM2 version          : 6.0.14
+2026-02-18T10:09:46: PM2 log: Node.js version      : 24.13.1
+2026-02-18T10:09:46: PM2 log: Current arch         : x64
+2026-02-18T10:09:46: PM2 log: PM2 home             : /home/pirate/.pm2
+2026-02-18T10:09:46: PM2 log: PM2 PID file         : /home/pirate/.pm2/pm2.pid
+2026-02-18T10:09:46: PM2 log: RPC socket file      : /home/pirate/.pm2/rpc.sock
+2026-02-18T10:09:46: PM2 log: BUS socket file      : /home/pirate/.pm2/pub.sock
+2026-02-18T10:09:46: PM2 log: Application log path : /home/pirate/.pm2/logs
+2026-02-18T10:09:46: PM2 log: Worker Interval      : 30000
+2026-02-18T10:09:46: PM2 log: Process dump file    : /home/pirate/.pm2/dump.pm2
+2026-02-18T10:09:46: PM2 log: Concurrent actions   : 2
+2026-02-18T10:09:46: PM2 log: SIGTERM timeout      : 1600
+2026-02-18T10:09:46: PM2 log: Runtime Binary       : /home/pirate/.nvm/versions/node/v24.13.1/bin/node
+2026-02-18T10:09:46: PM2 log: ===============================================================================
+2026-02-18T10:09:46: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:09:46: PM2 log: App [investor:0] online
+2026-02-18T10:37:24: PM2 log: Stopping app:investor id:0
+2026-02-18T10:37:24: PM2 log: App [investor:0] exited with code [0] via signal [SIGINT]
+2026-02-18T10:37:24: PM2 log: pid=17489 msg=process killed
+2026-02-18T10:37:24: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:37:24: PM2 log: App [investor:0] online
+2026-02-18T10:39:49: PM2 log: Stopping app:investor id:0
+2026-02-18T10:39:49: PM2 log: App [investor:0] exited with code [0] via signal [SIGINT]
+2026-02-18T10:39:49: PM2 log: pid=18758 msg=process killed
+2026-02-18T10:39:49: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:39:49: PM2 log: App [investor:0] online
+2026-02-18T10:44:59: PM2 log: Stopping app:investor id:0
+2026-02-18T10:44:59: PM2 log: App [investor:0] exited with code [0] via signal [SIGINT]
+2026-02-18T10:44:59: PM2 log: pid=19326 msg=process killed
+2026-02-18T10:44:59: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T10:44:59: PM2 log: App [investor:0] online
+2026-02-18T11:17:53: PM2 log: Stopping app:investor id:0
+2026-02-18T11:17:53: PM2 log: App [investor:0] exited with code [0] via signal [SIGINT]
+2026-02-18T11:17:53: PM2 log: pid=19732 msg=process killed
+2026-02-18T11:17:53: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T11:17:53: PM2 log: App [investor:0] online
+2026-02-18T11:23:09: PM2 log: Stopping app:investor id:0
+2026-02-18T11:23:09: PM2 log: App [investor:0] exited with code [0] via signal [SIGINT]
+2026-02-18T11:23:09: PM2 log: pid=24889 msg=process killed
+2026-02-18T11:23:09: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T11:23:09: PM2 log: App [investor:0] online
+2026-02-18T11:25:00: PM2 log: Stopping app:investor id:0
+2026-02-18T11:25:00: PM2 log: App [investor:0] exited with code [0] via signal [SIGINT]
+2026-02-18T11:25:00: PM2 log: pid=26357 msg=process killed
+2026-02-18T11:25:00: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T11:25:00: PM2 log: App [investor:0] online
+2026-02-18T11:57:10: PM2 log: Stopping app:investor id:0
+2026-02-18T11:57:10: PM2 log: App [investor:0] exited with code [0] via signal [SIGINT]
+2026-02-18T11:57:10: PM2 log: pid=26881 msg=process killed
+2026-02-18T11:57:10: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T11:57:11: PM2 log: App [investor:0] online
+2026-02-18T12:36:09: PM2 log: Stopping app:investor id:0
+2026-02-18T12:36:09: PM2 log: App [investor:0] exited with code [0] via signal [SIGINT]
+2026-02-18T12:36:10: PM2 log: pid=28736 msg=process killed
+2026-02-18T12:36:10: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T12:36:10: PM2 log: App [investor:0] online
+2026-02-18T12:42:52: PM2 log: Stopping app:investor id:0
+2026-02-18T12:42:52: PM2 log: App [investor:0] exited with code [0] via signal [SIGINT]
+2026-02-18T12:42:52: PM2 log: pid=31537 msg=process killed
+2026-02-18T12:42:52: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T12:42:52: PM2 log: App [investor:0] online
+2026-02-18T12:45:51: PM2 log: Stopping app:investor id:0
+2026-02-18T12:45:51: PM2 log: App [investor:0] exited with code [0] via signal [SIGINT]
+2026-02-18T12:45:51: PM2 log: pid=32021 msg=process killed
+2026-02-18T12:45:51: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T12:45:51: PM2 log: App [investor:0] online
+2026-02-18T12:55:54: PM2 log: Stopping app:investor id:0
+2026-02-18T12:55:54: PM2 log: App [investor:0] exited with code [0] via signal [SIGINT]
+2026-02-18T12:55:54: PM2 log: pid=32216 msg=process killed
+2026-02-18T12:55:54: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T12:55:54: PM2 log: App [investor:0] online
+2026-02-18T12:56:48: PM2 log: Stopping app:investor id:0
+2026-02-18T12:56:48: PM2 log: App [investor:0] exited with code [0] via signal [SIGINT]
+2026-02-18T12:56:49: PM2 log: pid=32750 msg=process killed
+2026-02-18T12:56:49: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T12:56:49: PM2 log: App [investor:0] online
+2026-02-18T12:59:48: PM2 log: Stopping app:investor id:0
+2026-02-18T12:59:48: PM2 log: App [investor:0] exited with code [0] via signal [SIGINT]
+2026-02-18T12:59:48: PM2 log: pid=32852 msg=process killed
+2026-02-18T12:59:48: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T12:59:48: PM2 log: App [investor:0] online
+2026-02-18T13:03:05: PM2 log: Stopping app:investor id:0
+2026-02-18T13:03:05: PM2 log: App [investor:0] exited with code [0] via signal [SIGINT]
+2026-02-18T13:03:06: PM2 log: pid=32999 msg=process killed
+2026-02-18T13:03:06: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:03:06: PM2 log: App [investor:0] online
+2026-02-18T13:03:31: PM2 log: Stopping app:investor id:0
+2026-02-18T13:03:31: PM2 log: App [investor:0] exited with code [0] via signal [SIGINT]
+2026-02-18T13:03:31: PM2 log: pid=33259 msg=process killed
+2026-02-18T13:03:31: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:03:31: PM2 log: App [investor:0] online
+2026-02-18T13:03:31: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T13:03:31: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:03:31: PM2 log: App [investor:0] online
+2026-02-18T13:03:31: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T13:03:31: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:03:31: PM2 log: App [investor:0] online
+2026-02-18T13:03:31: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T13:03:31: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:03:31: PM2 log: App [investor:0] online
+2026-02-18T13:03:32: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T13:03:32: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:03:32: PM2 log: App [investor:0] online
+2026-02-18T13:03:32: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T13:03:32: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:03:32: PM2 log: App [investor:0] online
+2026-02-18T13:03:32: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T13:03:32: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:03:32: PM2 log: App [investor:0] online
+2026-02-18T13:03:32: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T13:03:32: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:03:32: PM2 log: App [investor:0] online
+2026-02-18T13:03:32: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T13:03:32: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:03:32: PM2 log: App [investor:0] online
+2026-02-18T13:03:33: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T13:03:33: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:03:33: PM2 log: App [investor:0] online
+2026-02-18T13:03:33: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T13:03:33: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:03:33: PM2 log: App [investor:0] online
+2026-02-18T13:03:33: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T13:03:33: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:03:33: PM2 log: App [investor:0] online
+2026-02-18T13:03:34: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T13:03:34: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:03:34: PM2 log: App [investor:0] online
+2026-02-18T13:03:34: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T13:03:34: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:03:34: PM2 log: App [investor:0] online
+2026-02-18T13:03:34: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T13:03:34: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:03:34: PM2 log: App [investor:0] online
+2026-02-18T13:03:34: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T13:03:34: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:03:34: PM2 log: App [investor:0] online
+2026-02-18T13:03:34: PM2 log: App [investor:0] exited with code [1] via signal [SIGINT]
+2026-02-18T13:03:34: PM2 log: Script /home/pirate/investor/server.js had too many unstable restarts (16). Stopped. "errored"
+2026-02-18T13:04:11: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:04:11: PM2 log: App [investor:0] online
+2026-02-18T13:04:41: PM2 log: Stopping app:investor id:0
+2026-02-18T13:04:41: PM2 log: App [investor:0] exited with code [0] via signal [SIGINT]
+2026-02-18T13:04:41: PM2 log: pid=33595 msg=process killed
+2026-02-18T13:04:41: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:04:41: PM2 log: App [investor:0] online
+2026-02-18T13:17:30: PM2 log: Stopping app:investor id:0
+2026-02-18T13:17:30: PM2 log: App [investor:0] exited with code [0] via signal [SIGINT]
+2026-02-18T13:17:30: PM2 log: pid=33670 msg=process killed
+2026-02-18T13:17:30: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-18T13:17:30: PM2 log: App [investor:0] online
+2026-02-21T14:09:31: PM2 log: ===============================================================================
+2026-02-21T14:09:31: PM2 log: --- New PM2 Daemon started ----------------------------------------------------
+2026-02-21T14:09:31: PM2 log: Time                 : Sat Feb 21 2026 14:09:31 GMT-0500 (Eastern Standard Time)
+2026-02-21T14:09:31: PM2 log: PM2 version          : 6.0.14
+2026-02-21T14:09:31: PM2 log: Node.js version      : 24.13.1
+2026-02-21T14:09:31: PM2 log: Current arch         : x64
+2026-02-21T14:09:31: PM2 log: PM2 home             : /home/pirate/.pm2
+2026-02-21T14:09:31: PM2 log: PM2 PID file         : /home/pirate/.pm2/pm2.pid
+2026-02-21T14:09:31: PM2 log: RPC socket file      : /home/pirate/.pm2/rpc.sock
+2026-02-21T14:09:31: PM2 log: BUS socket file      : /home/pirate/.pm2/pub.sock
+2026-02-21T14:09:31: PM2 log: Application log path : /home/pirate/.pm2/logs
+2026-02-21T14:09:31: PM2 log: Worker Interval      : 30000
+2026-02-21T14:09:31: PM2 log: Process dump file    : /home/pirate/.pm2/dump.pm2
+2026-02-21T14:09:31: PM2 log: Concurrent actions   : 2
+2026-02-21T14:09:31: PM2 log: SIGTERM timeout      : 1600
+2026-02-21T14:09:31: PM2 log: Runtime Binary       : /home/pirate/.nvm/versions/node/v24.13.1/bin/node
+2026-02-21T14:09:31: PM2 log: ===============================================================================
+2026-02-21T14:09:31: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-21T14:09:31: PM2 log: App [investor:0] online
+2026-02-22T03:04:06: PM2 log: App [investor:0] exited with code [0] via signal [SIGTERM]
+2026-02-22T03:04:06: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-22T03:04:06: PM2 log: App [investor:0] online
+2026-02-22T03:04:08: PM2 log: App [investor:0] exited with code [0] via signal [SIGTERM]
+2026-02-22T03:04:08: PM2 log: App [investor:0] starting in -fork mode-
+2026-02-22T03:04:08: PM2 log: App [investor:0] online
+2026-02-22T03:07:25: PM2 log: Stopping app:investor id:0
+2026-02-22T03:07:25: PM2 log: App [investor:0] exited with code [0] via signal [SIGINT]
+2026-02-22T03:07:25: PM2 log: pid=33742 msg=process killed
+2026-03-14T04:43:10: PM2 log: App [crash-game:0] starting in -fork mode-
+2026-03-14T04:43:10: PM2 log: App [crash-game:0] online
