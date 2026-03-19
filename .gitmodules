@@ -1,0 +1,12 @@
+[submodule "crash"]
+	path = crash
+	url = ./crash
+[submodule "investor"]
+	path = investor
+	url = ./investor
+[submodule "ref-akashmahlaz"]
+	path = ref-akashmahlaz
+	url = ./ref-akashmahlaz
+[submodule "ref-fairrustana"]
+	path = ref-fairrustana
+	url = ./ref-fairrustana
